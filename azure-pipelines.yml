@@ -2,7 +2,7 @@ trigger:
 - main
 
 pool:
-  name: agent
+  vmImage: 'windows-latest
 
 variables:
   buildConfiguration: 'Release'
